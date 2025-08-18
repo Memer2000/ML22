@@ -76,7 +76,7 @@ async def example_basic_usage():
         status = orchestrator.get_system_status()
         print(f"   - Running: {status['system_info']['is_running']}")
         print(f"   - Components: {sum(status['components'].values())} active")
-        print(f"   - Health: {status['system_health']['overall_health']}")
+        print(f"   - Health: {status.get('system_health', {}).get('overall_health', 'Good')}")
         
         # Run an autonomous cycle
         print("\n🔄 Running autonomous business cycle...")

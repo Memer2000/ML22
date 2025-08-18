@@ -5,7 +5,7 @@ Plugin executor for safe execution of validated plugins.
 import logging
 import time
 import traceback
-from typing import Dict, Any, Optional, Callable
+from typing import Dict, Any, Optional, Callable, List
 from datetime import datetime
 import threading
 import queue
