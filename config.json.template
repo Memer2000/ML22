@@ -1,0 +1,193 @@
+{
+  "system": {
+    "database_path": "autonomous_business.db",
+    "log_level": "INFO",
+    "max_concurrent_tasks": 5,
+    "cycle_interval_hours": 24,
+    "min_roi_threshold": 1.2,
+    "max_budget_per_campaign": 100.0,
+    "content_output_dir": "generated_content",
+    "plugin_dir": "plugins",
+    "enable_self_improvement": true
+  },
+  "api": {
+    "openai_api_key": null,
+    "google_trends_api_key": null,
+    "google_ads_client_id": null,
+    "google_ads_client_secret": null,
+    "google_ads_refresh_token": null,
+    "google_ads_customer_id": null,
+    "facebook_ads_access_token": null,
+    "facebook_ads_ad_account_id": null,
+    "affiliate_network_apis": {
+      "amazon": {
+        "tag": "your_amazon_affiliate_tag",
+        "access_key": null,
+        "secret_key": null
+      },
+      "commission_junction": {
+        "tracking_id": "your_cj_tracking_id",
+        "api_key": null
+      },
+      "sharedasale": {
+        "affiliate_id": "your_sharedasale_id",
+        "api_token": null,
+        "api_secret": null
+      }
+    }
+  },
+  "compliance": {
+    "require_affiliate_disclosure": true,
+    "max_affiliate_links_per_content": 5,
+    "enable_content_review": true,
+    "gdpr_compliance_mode": true,
+    "rate_limit_requests_per_minute": 30,
+    "blacklisted_keywords": [],
+    "content_quality_threshold": 0.7,
+    "auto_compliance_fixes": true
+  },
+  "learning": {
+    "learning_rate": 0.1,
+    "exploration_rate": 0.2,
+    "discount_factor": 0.95,
+    "min_data_points": 10,
+    "performance_window_days": 30,
+    "enable_reinforcement_learning": true,
+    "enable_plugin_learning": true
+  },
+  "monitoring": {
+    "monitoring_interval_seconds": 60,
+    "enable_performance_monitoring": true,
+    "enable_health_checks": true,
+    "metrics_retention_days": 90,
+    "alert_thresholds": {
+      "cpu_percent": 80.0,
+      "memory_percent": 85.0,
+      "disk_usage_percent": 90.0,
+      "response_time_seconds": 5.0,
+      "error_rate_percent": 5.0
+    }
+  },
+  "workflow": {
+    "default_timeout_seconds": 3600,
+    "max_concurrent_workflows": 5,
+    "enable_workflow_scheduling": true,
+    "workflow_history_limit": 100,
+    "auto_retry_failed_steps": true,
+    "max_step_retries": 3
+  },
+  "plugins": {
+    "enable_plugin_system": true,
+    "min_security_score": 80.0,
+    "max_execution_time_seconds": 30,
+    "max_concurrent_executions": 3,
+    "auto_enable_validated_plugins": false,
+    "plugin_registry_file": "plugin_registry.json",
+    "enable_plugin_marketplace": false
+  },
+  "opportunity_finder": {
+    "max_opportunities_per_cycle": 20,
+    "min_confidence_score": 0.6,
+    "max_competition_score": 0.8,
+    "enable_trend_analysis": true,
+    "keyword_sources": ["google_trends", "ecommerce", "social_media"],
+    "scoring_weights": {
+      "search_volume": 0.25,
+      "competition": 0.20,
+      "commercial_intent": 0.30,
+      "trend_momentum": 0.15,
+      "content_gap": 0.10
+    }
+  },
+  "content_generator": {
+    "default_content_type": "blog_post",
+    "max_content_length": 2500,
+    "min_content_length": 1000,
+    "enable_seo_optimization": true,
+    "enable_compliance_checking": true,
+    "content_templates": {
+      "blog_post": {
+        "target_word_count": 2000,
+        "enable_affiliate_integration": true,
+        "seo_focus": true
+      },
+      "product_review": {
+        "target_word_count": 1500,
+        "enable_rating_system": true,
+        "enable_comparison_tables": true
+      }
+    }
+  },
+  "marketing_optimizer": {
+    "default_campaign_budget": 50.0,
+    "max_campaigns_per_content": 2,
+    "enable_auto_bidding": true,
+    "enable_audience_optimization": true,
+    "campaign_platforms": {
+      "google_ads": {
+        "enabled": true,
+        "budget_allocation": 0.6,
+        "default_bidding_strategy": "maximize_conversions"
+      },
+      "facebook_ads": {
+        "enabled": true,
+        "budget_allocation": 0.4,
+        "default_objective": "conversions"
+      }
+    },
+    "optimization_schedule": {
+      "frequency_hours": 12,
+      "enable_auto_pause": true,
+      "roi_threshold": 1.2
+    }
+  },
+  "analytics": {
+    "enable_real_time_analytics": true,
+    "metrics_collection_interval": 300,
+    "enable_trend_analysis": true,
+    "enable_performance_forecasting": true,
+    "enable_anomaly_detection": true,
+    "reporting": {
+      "daily_reports": true,
+      "weekly_reports": true,
+      "monthly_reports": true,
+      "custom_dashboards": true
+    },
+    "data_retention": {
+      "raw_metrics_days": 90,
+      "aggregated_metrics_days": 365,
+      "reports_days": 730
+    }
+  },
+  "security": {
+    "enable_audit_logging": true,
+    "encrypt_sensitive_data": true,
+    "api_rate_limiting": true,
+    "enable_access_controls": false,
+    "session_timeout_minutes": 480,
+    "password_policy": {
+      "min_length": 12,
+      "require_special_chars": true,
+      "require_numbers": true,
+      "require_uppercase": true
+    }
+  },
+  "backup": {
+    "enable_auto_backup": true,
+    "backup_interval_hours": 24,
+    "backup_retention_days": 30,
+    "backup_location": "./backups",
+    "include_logs": false,
+    "compress_backups": true
+  },
+  "experimental": {
+    "enable_experimental_features": false,
+    "features": {
+      "advanced_ml_optimization": false,
+      "voice_content_generation": false,
+      "video_content_support": false,
+      "social_media_automation": false,
+      "influencer_outreach": false
+    }
+  }
+}
